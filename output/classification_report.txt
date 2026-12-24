@@ -1,0 +1,17 @@
+Best Model: Random Forest
+Accuracy: 75.68%
+
+              precision    recall  f1-score   support
+
+          DI       0.57      0.25      0.34      6381
+       DI_HT       0.17      0.10      0.13       280
+    DI_HT_HY       0.12      0.06      0.08       169
+       DI_HY       0.72      0.93      0.81     13294
+          HT       0.12      0.17      0.14       517
+       HT_HY       0.07      0.06      0.06       213
+          HY       0.71      0.93      0.81     13957
+           N       0.92      0.73      0.81     20930
+
+    accuracy                           0.76     55741
+   macro avg       0.42      0.40      0.40     55741
+weighted avg       0.76      0.76      0.74     55741

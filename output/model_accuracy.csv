@@ -1,0 +1,5 @@
+Model,Accuracy
+KNN,69.11250246676593
+Decision Tree,66.5739760678854
+Random Forest,75.68217290683698
+Logistic Regression,46.066629590427155
